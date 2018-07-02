@@ -16,6 +16,7 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 
 
 
+
 **ARCHIVO questions.js** (noticias de la webapp)
 
 | Key           | Descripción |
