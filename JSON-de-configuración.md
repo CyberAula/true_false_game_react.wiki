@@ -1,6 +1,11 @@
 El archivo **config.js** permite modificar la UI de cada aplicación, la apariencia de la misma (colores, título de contenido, los diferentes textos que aparecen, el lenguaje...) y el archivo **questions.js** que permite definir noticias personalizadas.
 
 Estos dos archivos se encuentran en /app/config/config.js y /app/config/questions.js respectivamente.
+El archivo que proporciona el pull de preguntas que hace la aplicación se puede cambiar directamente por URL pasándo un parámetro con la dirección del JSON de configuración. Si generamos un nuevo JSON con un array de preguntas (siguiendo la estructura presentada en esta documentación) y lo subimos a un servicio como [http://myjson.com/](http://myjson.com/) se lo podemos pasar por URL a nuestra app con un parámetro especial que se llame "questions". Un ejemplo de esto sería nuestra app:
+[http://educainternet.es/scorm/packages/79/index.html](http://educainternet.es/scorm/packages/79/index.html)
+Que se podría personalizar con el JSON siguiente: [https://api.myjson.com/bins/mgbdu](https://api.myjson.com/bins/mgbdu) y quedaría así:
+[http://educainternet.es/scorm/packages/79/index.html?questions=https://api.myjson.com/bins/mgbdu](http://educainternet.es/scorm/packages/79/index.html?questions=https://api.myjson.com/bins/mgbdu)
+
 
 En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración:
 
@@ -20,6 +25,8 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 <br/>
 
 **ARCHIVO questions.js** (noticias de la webapp)
+
+Ejemplo: [https://api.myjson.com/bins/mgbdu](https://api.myjson.com/bins/mgbdu)
 
 | Key           | Descripción |
 |:-------------|:-------------|
