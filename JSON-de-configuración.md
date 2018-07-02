@@ -2,4 +2,11 @@ El archivo **config.js** permite modificar la UI de cada aplicación, la aparien
 
 Estos dos archivos se encuentran en /app/config/config.js y /app/config/questions.js respectivamente.
 
-Este documento explica las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración.
+En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración.
+
+
+#config.js (UI de la aplicación)
+
+| Key           | Descripción |
+|:-------------|:-------------|
+| name      | The name of the ViSH instance. The default value is 'ViSH'. |
