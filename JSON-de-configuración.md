@@ -5,7 +5,7 @@ Estos dos archivos se encuentran en /app/config/config.js y /app/config/question
 En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración.
 
 
-#config.js (UI de la aplicación)
+**Archivo config.js** (UI de la aplicación)
 
 | Key           | Descripción |
 |:-------------|:-------------|
