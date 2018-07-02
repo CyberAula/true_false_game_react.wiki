@@ -15,6 +15,8 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 |  |  | 
 
 
+</br>
+
 
 
 **ARCHIVO questions.js** (noticias de la webapp)
