@@ -2,7 +2,7 @@ El archivo **config.js** permite modificar la UI de cada aplicación, la aparien
 
 Estos dos archivos se encuentran en /app/config/config.js y /app/config/questions.js respectivamente.
 
-En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración.
+En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración:
 
 
 **ARCHIVO config.js** (UI de la aplicación)
@@ -12,12 +12,12 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 | question_array | Array de preguntas dentro de **questions.js** que se quiere renderizar |
 | name | Nombre de la aplicación |
 | app_logo | URL con el logo que se quiera integrar en la webapp |
-|  |  | 
-
+| type_app_text | Tipo de contenido en torno al cual se enfocan las noticias | 
+| initial_text | Texto principal de la webapp que aparece en la página principal antes de iniciar el juego |
+| with_reset_button | True/False para habilitar o deshabilitar este botón |
+| with_fullscreen | True/False para habilitar o deshabilitar este botón |
 
 <br/>
-
-
 
 **ARCHIVO questions.js** (noticias de la webapp)
 
