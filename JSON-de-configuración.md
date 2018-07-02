@@ -5,8 +5,11 @@ Estos dos archivos se encuentran en /app/config/config.js y /app/config/question
 En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en los archivos mencionados y su configuración.
 
 
-**Archivo config.js** (UI de la aplicación)
+**ARCHIVO config.js** (UI de la aplicación)
 
 | Key           | Descripción |
 |:-------------|:-------------|
-| name      | The name of the ViSH instance. The default value is 'ViSH'. |
+| question_array | Array de preguntas dentro de **questions.js** que se quiere renderizar. |
+| name | Nombre de la aplicación |
+| app_logo | URL con el logo que se quiera integrar en la webapp |
+|  |  | 
