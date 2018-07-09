@@ -50,6 +50,7 @@ Array de questions dentro de **news.json** (noticias de la webapp)
 | feedback_sitename | Nombre de la web (fuente) que desmiente la noticia en caso de que sea falsa, si no, dejar en blanco | 
 
 </br>
+</br>
 
-**ARCHIVO config_vars.json** (configuración color de la webapp)
+**ARCHIVO config_vars.json** (configuración color de la webapp)</br>
 Para configurar otros parámetros es necesario descargarse la aplicación. Puedes ver cómo modificar este archivo en la [página de configuración para desarrolladores](https://github.com/ging/true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-para-desarrolladores).
