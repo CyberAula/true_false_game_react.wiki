@@ -1,6 +1,6 @@
 Para personalizar cada aplicación es necesario crear un archivo .json, como por ejemplo **news.json**, en el que se define la configuración individualizada de cada webapp (título de contenido, los diferentes textos que aparecen, el lenguaje, noticias específicas...).
 
-Este archivos se encuentra en /app/config/examples/news.json. Se pueden crear nuevos archivos .json en la carpeta de examples para generar nuevas aplicaciones.
+Este archivo se encuentra en /app/config/examples/news.json. Se pueden crear nuevos archivos .json en la carpeta de examples para generar nuevas aplicaciones.
 
 El archivo **news.json** que proporciona el pull de preguntas que hace la aplicación se puede cambiar directamente por URL pasándo un parámetro con la dirección del JSON de configuración. Si generamos un nuevo JSON con un array de preguntas (siguiendo la estructura presentada en esta documentación) y lo subimos a un servicio como [http://myjson.com/](http://myjson.com/) se lo podemos pasar por URL a nuestra app con un parámetro especial que se llame "questions". Un ejemplo de esto sería nuestra app:
 [http://educainternet.es/scorm/packages/79/index.html](http://educainternet.es/scorm/packages/79/index.html)
