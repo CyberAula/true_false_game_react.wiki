@@ -1,18 +1,14 @@
-Para personalizar cada aplicación es necesario crear un archivo .json, como por ejemplo **news.json**, en el que se define la configuración individualizada de cada webapp (título de contenido, los diferentes textos que aparecen, el lenguaje, noticias específicas...).
+Para personalizar cada aplicación es necesario crear un archivo .json, como por ejemplo **news.json**, en el que se define la configuración individualizada de cada webapp (título de contenido, los diferentes textos que aparecen, el lenguaje, noticias específicas...). Se pueden ver varios ejemplos de archivos de configuración probados [aquí](https://github.com/ging/true_false_game_react/tree/master/app/config/examples).
 
-Este archivo se encuentra en /app/config/examples/news.json. Se pueden crear nuevos archivos .json en la carpeta de examples para generar nuevas aplicaciones, pero para eso hay que desacargar todo el código.
+Este archivo se coloca en /app/config/examples/xxx.json sustituyendo xxx por el nombre deseado. Y se tiene que cambiar la configuración de config_vars.json según se indica [aquí](https://github.com/ging/true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-para-desarrolladores) para apuntar a xxx.json (o el nuevo nombre que hayamos usado).
 
-El archivo **news.json** que proporciona el pull de preguntas que hace la aplicación se puede cambiar directamente por URL pasándo un parámetro con la dirección del JSON de configuración. Si generamos un nuevo JSON con un array de preguntas (siguiendo la estructura presentada en esta documentación) y lo subimos a un servicio como [http://myjson.com/](http://myjson.com/) se lo podemos pasar por URL a nuestra app con un parámetro especial que se llame "questions". Un ejemplo de esto sería nuestra app:
-[http://educainternet.es/scorm/packages/79/index.html](http://educainternet.es/scorm/packages/79/index.html)
-Que se podría personalizar con el JSON siguiente: [https://api.myjson.com/bins/mgbdu](https://api.myjson.com/bins/mgbdu) y quedaría así:
-[http://educainternet.es/scorm/packages/79/index.html?questions=https://api.myjson.com/bins/mgbdu](http://educainternet.es/scorm/packages/79/index.html?questions=https://api.myjson.com/bins/mgbdu)
+Adicionalmente si la app lo permite se le podrán pasar estos contenidos en un archivo de configuración por la URL, esto se hace [así](https://github.com/ging/true_false_game_react/wiki/Parámetro-de-configuración-por-URL).
 
+Ver ejemplos de archivos de configuración [aquí](https://github.com/ging/true_false_game_react/tree/master/app/config/examples).
 
 En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en el archivo mencionado y su configuración:
-
 **ARCHIVO news.json** (noticias de la webapp y parte de la UI de la misma)
 
-Ejemplo: [https://api.myjson.com/bins/mgbdu](https://api.myjson.com/bins/mgbdu)
 
 | Key           | Descripción |
 |:-------------|:-------------|
