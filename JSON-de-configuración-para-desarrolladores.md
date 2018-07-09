@@ -9,5 +9,5 @@ Además de la editar los parámetros mencionados en la [página de configuració
 
 <br/>
 
-**ARCHIVO news.json**
+**ARCHIVO news.json** <br/>
 Este archivo se encuentra en /app/config/examples/news.json. Se pueden crear nuevos archivos .json en la carpeta de examples para generar nuevas aplicaciones. Para ver cómo hacerlo, por favor visita la [página de configuración de contenidos](https://github.com/ging/true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos).
