@@ -3,7 +3,7 @@ Una vez hecho esto, tan solo hay que ir a la raiz del proyecto y ejecutar el sig
 ```bash
 npm install
 ```
-Si todo va bien solo queda arrancar el proyecto, para ello en el mismo directorio ejecutar:
+Si todo va bien solo queda arrancar el proyecto, para ello en el mismo directorio se deberá ejecutar el siguiente comando:
 ```bash
 npm start
 ```
