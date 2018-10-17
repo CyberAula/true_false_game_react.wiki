@@ -1,6 +1,6 @@
-# TrueFalseGameReact o FakeDetector
+# True False Game React
 
-TrueFalseGameReact, también llamado FakeDetector es una herramienta de código abierto, desarrollada con React y Redux y configurable a través de JSON, para aprendizaje e-learning de uso seguro de las TIC e internet, en concreto para detectar posibles fraudes en la red. 
+True False Game React es un juego configurable de código abierto desarrollado con React y Redux para el aprendizaje en línea, especialmente para las temáticas relacionadas con el uso seguro de las TIC e Internet. El juego muestra al usuario sitios web (mediante iframes o como capturas de pantalla de las webs originales) y el usuario tiene responder verdadero o falso a una pregunta formulada para cada uno de los sitios web. El juego da puntos por cada acierto y se comunica con cualquier LMS compatible con SCORM (p.e. Moodle) para dejar la nota, por lo que puede ser utilizado en cursos online.
 
 # Documentación  
 * [Instalación](https://github.com/ging/true_false_game_react/wiki/Instalaci%C3%B3n)
