@@ -22,7 +22,7 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 | message_good | Mensaje que se le da al usuario en el modal final, cuando el juego ha terminado y ha contestado algunas preguntas bien |
 | message_ok | Mensaje que se le da al usuario en el modal final, cuando el juego ha terminado y ha contestado pocas preguntas bien |
 | final_video | URL del vídeo que se muestra al final como retroalimentación para el usuario |
-| questions | Array de preguntas que contiene la aplicación. Los parámetros a configurar por cada pregunta son los listados en la tabla a continuación |
+| questions | Array de preguntas que contiene la aplicación. Los parámetros a configurar por cada pregunta son los listados en la tabla mostrada a continuación |
 
 <br/>
 
